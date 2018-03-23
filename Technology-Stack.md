@@ -1,4 +1,4 @@
-These are the packages and technologies used in the Camp Otter Project.
+The Camp Otter Project is building off of the experience from a number of prior prototype development efforts. The packages listed here are the starting point to guide early development. As the project requirements mature, the technology stack may evolve.
 
 ### Project Packages
 
