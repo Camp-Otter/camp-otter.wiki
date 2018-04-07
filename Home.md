@@ -5,5 +5,7 @@ Welcome to the Camp Otter Project wiki! This wiki hosts the project documentatio
 ## Documentation Contents
 
 * [Project Overview](./Project-Overview)
+* [Use Case Scenarios](./Scenarios)
 * [Project Technology Stack](./Technology-Stack)
+
 
