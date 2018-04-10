@@ -6,12 +6,12 @@ The Campaign Architecture breaks down the campaign activities that Camp Otter wi
 
 The main purpose of Camp Otter is to help a campaign team manage their campaign. The major activities that accomplish this are:
 
-1. [Manage Campaign Finances](#1.-Manage-Campaign-Finances)
+1. [Manage Campaign Finances](#1-Manage-Campaign-Finances)
 
 
-2. [Build Campaign Strategy](#2.-Build-Campaign-Strategy)
-3. [Manage Campaign Activities](#3.-Manage-Campaign-Activities)
-4. [Maintain Compliance](#4.-Maintain-Compliance)
+2. [Build Campaign Strategy](#2-Build-Campaign-Strategy)
+3. [Manage Campaign Activities](#3-Manage-Campaign-Activities)
+4. [Maintain Compliance](#4-Maintain-Compliance)
 
 ## 1. Manage Campaign Finances
 
