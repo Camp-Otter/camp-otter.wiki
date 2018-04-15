@@ -67,7 +67,7 @@ The campaign needs to define walking routes, assign volunteers, provide canvassi
 
 #### 3.2.2 Manage Phone Bank
 
-Phone banking can use either manual or automatic dialing. In either case, the campaign needs to give volunteers clear instructions, a coordinated call list to avoid repeat calling, and a way to collect responses to questions. Phone banking scenarios are described [here](/Scenarios#phone-banks).
+Phone banking can use either manual or automatic dialing. In either case, the campaign needs to give volunteers clear instructions, a coordinated call list to avoid repeat calling, and a way to collect responses to questions. Phone banking scenarios are described [here](./Scenarios#phone-banks).
 
 #### 3.2.3 Manage Mailing Campaign
 
