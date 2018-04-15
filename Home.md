@@ -30,14 +30,14 @@ Camp Otter is a secured web-based system of applications hosted on a campaign's 
 
 ## Development Documentation
 
-The development documentation contains design guidance for building the Camp Otter system.
+The development documentation contains design guidance for building the Camp Otter system.  
 
 ###Architecture Design Documentation
 
 * [Campaign Architecture](./Campaign-Architecture-Description)
 * [User Descriptions](./User-Descriptions)
 * [Use Case Scenarios](./Scenarios)
-
+* [Core Data Model](./Core-App-Data-Model)
 
 ###Technical Documentation
 
