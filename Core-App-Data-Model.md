@@ -1,6 +1,6 @@
 The core Camp Otter application defines the basic building blocks of a campaign model, and is the framework for the functionality in other apps. There are two core model components: **People** and **Elections**.
 
-![core_model_diagram](D:\Code\Camp Otter Project\project-wiki\core_model_diagram.png)
+![core_model_diagram](core_model_diagram.png)
 
 ### People
 
