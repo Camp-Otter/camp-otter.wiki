@@ -15,4 +15,13 @@ The Camp Otter Project is building off of the experience from a number of prior 
 
 * [Docker Compose](https://docs.docker.com/compose/) - containerized deployment
 
+### Databases
 
+Camp Otter uses a [PostGIS](https://postgis.net) database server.  The primary database contains all the application data, and the tiger database stores [PostGIS Tiger geospatial data](https://postgis.net/docs/manual-2.4/Extras.html#Tiger_Geocoder) for geocoding, address lookup, and address processing.  [Here's a description](http://opendesignarch.blogspot.com/2015/09/installing-tiger-geocoder-on-postgis-21.html) of how to set up the tiger database manually.
+
+A docker container image is available to set up the required databases.  The usage is:
+
+```shell
+docker run --name django-postgis -e POSTGRES_PASSWORD=<asecurepassword> -p:8080:5432 -d paulopperman/docker-postgis-tiger
+docker exec -it django-postgis ./init-db.sh
+```
